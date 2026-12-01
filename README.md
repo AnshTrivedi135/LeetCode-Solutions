@@ -886,6 +886,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/0175-combine-two-tables) |
 | [0180-consecutive-numbers](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/0180-consecutive-numbers) |
 | [0184-department-highest-salary](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/0184-department-highest-salary) |
 | [0196-delete-duplicate-emails](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/0196-delete-duplicate-emails) |
