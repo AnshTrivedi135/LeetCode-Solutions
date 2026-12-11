@@ -872,6 +872,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1462-course-schedule-iv](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/1462-course-schedule-iv) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [2497-maximum-star-sum-of-a-graph](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2497-maximum-star-sum-of-a-graph) |
 ## Graph Coloring
 |  |
@@ -1002,6 +1003,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 ## Bubble Sort
 |  |
 | ------- |
