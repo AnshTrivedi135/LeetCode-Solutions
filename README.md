@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1883-minimum-skips-to-arrive-at-meeting-on-time](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/1883-minimum-skips-to-arrive-at-meeting-on-time) |
 | [2222-number-of-ways-to-select-buildings](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2222-number-of-ways-to-select-buildings) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2538-difference-between-maximum-and-minimum-price-sum](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2538-difference-between-maximum-and-minimum-price-sum) |
 | [2581-count-number-of-possible-root-nodes](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2581-count-number-of-possible-root-nodes) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3335-total-characters-in-string-after-transformations-i](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/3335-total-characters-in-string-after-transformations-i) |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2497-maximum-star-sum-of-a-graph](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [2536-increment-submatrices-by-one](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2536-increment-submatrices-by-one) |
 | [2537-count-the-number-of-good-subarrays](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2537-count-the-number-of-good-subarrays) |
+| [2538-difference-between-maximum-and-minimum-price-sum](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2538-difference-between-maximum-and-minimum-price-sum) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2549-count-distinct-numbers-on-board](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2549-count-distinct-numbers-on-board) |
 | [2581-count-number-of-possible-root-nodes](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2581-count-number-of-possible-root-nodes) |
@@ -508,6 +510,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1448-count-good-nodes-in-binary-tree](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2236-root-equals-sum-of-children) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2415-reverse-odd-levels-of-binary-tree) |
+| [2538-difference-between-maximum-and-minimum-price-sum](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2538-difference-between-maximum-and-minimum-price-sum) |
 | [2581-count-number-of-possible-root-nodes](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2581-count-number-of-possible-root-nodes) |
 ## Depth-First Search
 |  |
@@ -529,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1462-course-schedule-iv](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/1462-course-schedule-iv) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2415-reverse-odd-levels-of-binary-tree) |
+| [2538-difference-between-maximum-and-minimum-price-sum](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2538-difference-between-maximum-and-minimum-price-sum) |
 | [2581-count-number-of-possible-root-nodes](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2581-count-number-of-possible-root-nodes) |
 ## Binary Search Tree
 |  |
@@ -1039,4 +1043,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+## DP on Trees
+|  |
+| ------- |
+| [2538-difference-between-maximum-and-minimum-price-sum](https://github.com/AnshTrivedi135/LeetCode-Solutions/tree/master/2538-difference-between-maximum-and-minimum-price-sum) |
 <!---LeetCode Topics End-->
